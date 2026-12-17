@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#FBF8F0"/>
+  <radialGradient id="bgGlow" cx="50%" cy="48%" r="50%">
+    <stop offset="0%" stop-color="#F5ECD7"/>
+    <stop offset="100%" stop-color="#FBF8F0"/>
+  </radialGradient>
+  <rect width="800" height="600" fill="url(#bgGlow)"/>
+  <ellipse cx="400" cy="455" rx="230" ry="38" fill="#DFD4BE" opacity="0.65"/>
+  <!-- Wooden bowl -->
+  <path d="M210 330 C210 435 300 460 400 460 C500 460 590 435 590 330 Z" fill="#8C582B"/>
+  <path d="M210 330 C210 355 295 372 400 372 C505 372 590 355 590 330 C590 308 505 292 400 292 C295 292 210 308 210 330 Z" fill="#A86D38"/>
+  <!-- Nattu Sarkarai heap -->
+  <path d="M232 330 C260 275 330 190 400 185 C470 190 540 275 568 330 C520 355 460 362 400 362 C340 362 280 355 232 330 Z" fill="#B56727"/>
+  <path d="M265 325 C300 265 350 205 400 195 C440 210 485 265 520 325 C470 345 435 350 400 350 C350 350 305 342 265 325 Z" fill="#C97832"/>
+  <!-- Granules -->
+  <circle cx="370" cy="240" r="4" fill="#9A5119"/>
+  <circle cx="425" cy="252" r="5" fill="#9A5119"/>
+  <circle cx="395" cy="215" r="3.5" fill="#E1964B"/>
+  <circle cx="340" cy="295" r="4.5" fill="#9A5119"/>
+  <circle cx="455" cy="300" r="4" fill="#E1964B"/>
+  <circle cx="625" cy="438" r="14" fill="#B56727" opacity="0.85"/>
+  <circle cx="655" cy="446" r="9" fill="#C97832" opacity="0.85"/>
+  <circle cx="602" cy="448" r="6" fill="#9A5119" opacity="0.7"/>
+  <!-- Botanical leaf accent -->
+  <path d="M135 415 C155 365 205 350 235 375 C215 415 170 430 135 415 Z" fill="#4B7F47"/>
+  <path d="M135 415 C175 395 205 385 232 376" stroke="#8FBF7F" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

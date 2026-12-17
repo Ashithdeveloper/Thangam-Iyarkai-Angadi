@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#FBF8F0"/>
+  <ellipse cx="400" cy="456" rx="225" ry="36" fill="#E0D6C3" opacity="0.68"/>
+  <!-- Wooden bowl -->
+  <path d="M210 338 C210 435 295 458 400 458 C505 458 590 435 590 338 Z" fill="#825027"/>
+  <ellipse cx="400" cy="338" rx="190" ry="38" fill="#A06739"/>
+  <!-- Manakakand golden-brown herbal bites -->
+  <circle cx="320" cy="312" r="34" fill="#9A592A"/>
+  <circle cx="385" cy="300" r="36" fill="#AA6633"/>
+  <circle cx="452" cy="314" r="34" fill="#8C4E22"/>
+  <circle cx="352" cy="264" r="32" fill="#B5723D"/>
+  <circle cx="422" cy="262" r="33" fill="#A25F2C"/>
+  <circle cx="390" cy="222" r="30" fill="#BF7C45"/>
+  <circle cx="290" cy="335" r="28" fill="#8E5023"/>
+  <circle cx="496" cy="336" r="27" fill="#99582A"/>
+  <!-- Loose pieces in foreground -->
+  <circle cx="622" cy="426" r="26" fill="#9A592A"/>
+  <circle cx="668" cy="442" r="20" fill="#B5723D"/>
+  <circle cx="585" cy="448" r="18" fill="#84491F"/>
+  <!-- Botanical leaf -->
+  <path d="M130 420 C155 370 205 360 230 388 C205 426 162 438 130 420 Z" fill="#467C43"/>
+</svg>
